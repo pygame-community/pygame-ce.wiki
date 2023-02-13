@@ -19,8 +19,8 @@ How to build pygame-ce from source so you can make and test changes you make to 
 ## Contributing
 
 * Many ways to contribute (docs, tutorials, testing, python code, C code).
-* Opening a pull request to pygame-ce.
-* Opening a **great** pull request to pygame-ce.
+* [[Opening a pull request]].
+* Opening a **great** pull request.
 * Contribution guidelines, CI testing and the review process.
 
 ## Reviewing
