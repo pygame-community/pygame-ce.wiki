@@ -18,9 +18,9 @@ The standard process for opening a pull request is the same across all open sour
     
     ![image](https://user-images.githubusercontent.com/13382426/218567466-c6544380-776a-45a8-b380-7435dcafaca2.png)
 
-    where I just paste in the URL of the repository.
+    Where I just paste in the URL of the repository.
 
-3. Create a new branch from the main branch of your forked, cloned local repository where you will make your changes. Try to give it a sensible name that relates to your changes, this will help reviewers later. I personally make branches with PyCharms interface here:
+3. Create a new branch from the main branch of your forked, cloned local repository where you will make your changes. Try to give it a sensible name that relates to your changes, this will help reviewers later. I personally make branches with PyCharm's interface here:
     
     ![image](https://user-images.githubusercontent.com/13382426/218568063-a82a5499-5b8c-4c26-8a59-40381f8668c4.png)
 
@@ -30,9 +30,9 @@ The standard process for opening a pull request is the same across all open sour
 
 5. Make sure your code actually compiles and does what it is supposed to do with a bit of testing. Better still write some unit/CI tests for the fix or new feature.
 
-6. Run your changes through the linting programs. That means something like: `black test/blit_test.py` in the Terminal (PyCharm has one built in) for python code or `clang-format src_c/math.c -i` for C code. black is easy to install from PyPI but clang-format may require a bit more effort ons ome platforms. I personally grab [the latest LLVM release (-win64.exe) from this page](https://github.com/llvm/llvm-project/releases).
+6. Run your changes through the linting programs. That means something like: `black test/blit_test.py` in the terminal/command line for python code, or `clang-format src_c/math.c -i` for C code. PyCharm has a terminal built in, but you can also use your normal OS terminal/shell. `black` is easy to install from [PyPI](https://pypi.org/) using pip, but `clang-format` may require a bit more effort on some platforms to make it actually work. I personally grab [the latest LLVM release (-win64.exe) from this page](https://github.com/llvm/llvm-project/releases) and install the python package from [PyPI](https://pypi.org/).
 
-7. Commit everything to your local repository with a short sensible 1 line commit message. This message will eventually be visible in the public github repo so you want it to make some sense.
+7. Commit everything to your local repository with a short sensible one line commit message. This message will eventually be visible in the public github repo so you want it to make some sense.
 
 8. Push your local repository changes to your personal remote fork.
 
