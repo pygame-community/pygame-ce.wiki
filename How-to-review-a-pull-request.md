@@ -5,10 +5,10 @@ Reviewing a PR can be a daunting task - so much responsibility! However as with 
 
 ## The Jargon
 
-PR = Pull request. How people start the process of contributing code to pygame_ce.
-LGTM = Looks good to me. A frequently used phrase when you have finished reviewing a pull request. I like to add a cheeky thumbs up too.
-CI = Continuous Integration. Mostly a bunch of test runners that will run the pygame tests on a large range of hardware and software versions. Also lints your code style.
-Linter = Generally enforces the python community coding standards known as PEP 8 on python code and Clang coding standards for C. pygame_ce uses the black linter for python and clang-format for C code. 
+* **PR** = Pull request. How people start the process of contributing code to pygame_ce.
+* **LGTM** = Looks good to me. A frequently used phrase when you have finished reviewing a pull request. I like to add a cheeky thumbs up too.
+* **CI** = Continuous Integration. Mostly a bunch of test runners that will run the pygame-ce tests on a large range of hardware and software versions. Also lints your code style.
+* **Linter** = Generally enforces the python community coding standards known as PEP 8 on python code and Clang coding standards for C. pygame_ce uses the black linter for python and clang-format for C code. 
 
 ## A reviewer's checklist:
 
