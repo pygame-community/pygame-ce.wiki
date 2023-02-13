@@ -14,7 +14,7 @@ How to build pygame-ce from source so you can make and test changes you make to 
 
 * Compiling on MacOS.
 * Compiling on linux.
-* Compiling on Windows.
+* [[Compiling on Windows]].
 
 ## Contributing
 
