@@ -30,7 +30,7 @@ The standard process for opening a pull request is the same across all open sour
 
 5. Make sure your code actually compiles and does what it is supposed to do with a bit of testing. Better still write some unit/CI tests for the fix or new feature.
 
-6. Run your changes through the linting programs. That means something like: `black test/blit_test.py` in the terminal/command line for python code, or `clang-format src_c/math.c -i` for C code. PyCharm has a terminal built in, but you can also use your normal OS terminal/shell. `black` is easy to install from [PyPI](https://pypi.org/) using pip, but `clang-format` may require a bit more effort on some platforms to make it actually work. I personally grab [the latest LLVM release (-win64.exe) from this page](https://github.com/llvm/llvm-project/releases) and install the python package from [PyPI](https://pypi.org/).
+6. Run your changes through the linting and autoformatting programs. That means something like: `black test/blit_test.py` in the terminal/command line for python code, or `clang-format src_c/math.c -i` for C code. PyCharm has a terminal built in, but you can also use your normal OS terminal/shell. `black` is easy to install from [PyPI](https://pypi.org/) using pip, but `clang-format` may require a bit more effort on some platforms to make it actually work. I personally grab [the latest LLVM release (-win64.exe) from this page](https://github.com/llvm/llvm-project/releases) and install the python package from [PyPI](https://pypi.org/).
 
 7. Commit everything to your local repository with a short sensible one line commit message. This message will eventually be visible in the public github repo so you want it to make some sense.
 
