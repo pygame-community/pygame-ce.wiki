@@ -30,6 +30,11 @@ How to build pygame-ce from source so you can make and test changes you make to 
 * [[How to review a pull request]].
 * How to become a trusted reviewer.
 
+## Triaging issues
+
+* [[Labelling & linking reported issues]]
+* [[When to close an issue]]
+
 ## Governance
 
 Currently the project has a three tiered membership structure. 
