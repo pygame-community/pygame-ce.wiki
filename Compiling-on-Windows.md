@@ -14,3 +14,7 @@ set MSSdk=1
 python -m buildconfig --download
 pip install .
 ```
+
+    It should look a bit like this:
+
+    ![image](https://user-images.githubusercontent.com/13382426/218819825-d5e0f4f2-7318-4c97-8b42-a03fb99fd874.png)
