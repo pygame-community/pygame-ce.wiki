@@ -1,6 +1,6 @@
 Welcome to the Pygame Community Edition GitHub contributor guides and help wiki pages.
 
-The purpose of these pages is to help contributors and reviewers improve pygame-ce with information on how to compile, create pull requests and review pull requests.
+The purpose of these pages is to help contributors and reviewers improve pygame-ce with information on how to compile, create pull requests and review pull requests. It also contains information on how the Pygame Community Edition project is currently governed.
 
 ## Pygame CE Developer Overview
 
@@ -29,4 +29,17 @@ How to build pygame-ce from source so you can make and test changes you make to 
 * [[How to review a pull request]].
 * How to become a trusted reviewer.
 
+## Governance
+
+Currently the project has a three tiered membership structure. 
+
+New members enter as contributors (appointed by the steering council) and gain voting rights for the steering council elections, the ability to make pygame-ce branches and the power to make _meaningful_ pull request reviews. 
+
+Once a contributor has been in good standing and made substantial good quality contributions (including PR reviews) for approximately six months or more they will be considered for appointment to the 'Experienced Reviewers' team by the steering council. All pull requests need one review from an experienced reviewer before they can be merged.
+
+Finally there is the steering council, all contributors get a vote for annual elections to the steering council. The council consists of no less than three members and has responsibility for appointing members to teams, releases of pygame-ce, the next round of steeering council elections and general policy for Pygame Community Edition. You can read more below:
+
+* [[Governance Policies]]
+* [[The Steering Council]]
+* [[Experienced Reviewers and Contributors]]
 
