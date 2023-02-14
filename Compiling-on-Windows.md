@@ -2,7 +2,10 @@
 
 1. Clone/Checkout pygame-ce from github.
 2. Install [Visual Studio Build tools](https://aka.ms/vs/17/release/vs_buildtools.exe)
-3. Open a "Developer Command Prompt"
+3. Open a "Developer Command Prompt":
+    
+![image](https://user-images.githubusercontent.com/13382426/218819077-fa27f231-e526-49e5-8e0a-42c0dc714883.png)
+
 4. `cd` into the pygame-ce directory on your PC.
 5. enter the following commands: 
 ```cmd
