@@ -14,7 +14,7 @@ git clone https://github.com/pygame-community/pygame-ce.git
 
 3. Change into the pygame subdirectory you just created, and build pygame:
 ```
-cd pygame
+cd pygame-ce
 python3 -m buildconfig
 python3 -m pip install . --user
 ```
