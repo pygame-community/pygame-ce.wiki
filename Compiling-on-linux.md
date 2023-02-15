@@ -12,9 +12,11 @@ sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf
 git clone https://github.com/pygame/pygame.git
 ```
 
-3. Change into the pygame subdirectory you just created with the clone and build pygame:
+3. Change into the pygame subdirectory you just created, and build pygame:
 ```
 cd pygame
 python3 -m buildconfig
 python3 -m pip install . --user
 ```
+
+4. That's it!
