@@ -12,7 +12,7 @@ sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf
 git clone https://github.com/pygame-community/pygame-ce.git
 ```
 
-3. Change into the pygame subdirectory you just created, and build pygame:
+3. Change into the pygame subdirectory you just created, and build pygame Community Edition:
 ```
 cd pygame-ce
 python3 -m buildconfig
