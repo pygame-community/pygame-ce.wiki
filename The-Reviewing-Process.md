@@ -11,3 +11,10 @@ For your pull request to be merged into the main branch of Pygame Community Edit
 ### Other notes & tips
 
 * You can't review your own pull request.
+* **When to merge?** - Other than, does the CI pass? and, does it have enough reviews? I'd say this depends on several factors:
+    - the size of the PR
+    - number of reviews
+    - does it add new API? 
+
+    Smaller PRs can generally be merged much more quickly, PRs that affect only comments, style or documentation generally aren't worth that much debate over. However, if somebody has added an entire new submodule; maybe give it a couple of weeks to accumulate opinions.
+
