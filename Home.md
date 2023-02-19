@@ -47,5 +47,4 @@ Finally there is the steering council, all contributors get a vote for annual el
 
 * [[Governance Policies]]
 * [[The Steering Council]]
-* [[Experienced Reviewers and Contributors]]
 
