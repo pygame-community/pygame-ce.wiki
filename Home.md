@@ -30,7 +30,7 @@ How to build pygame-ce from source so you can make and test changes you make to 
 
 ## Triaging issues
 
-* [[Labelling & linking reported issues]]
+* [Labelling & linking reported issues](https://github.com/pygame-community/pygame-ce/wiki/Labelling-&-linking-reported-issues)
 * [[When to close an issue]]
 
 ## Governance
