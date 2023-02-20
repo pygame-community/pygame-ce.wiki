@@ -10,6 +10,10 @@
     
     ![image](https://user-images.githubusercontent.com/13382426/218819077-fa27f231-e526-49e5-8e0a-42c0dc714883.png)
 
+    **Note**:
+
+    You'll want to make sure you're using the correct developer command prompt for your python architecture. If you're using 32-bit python, then look for `vcvars32.bat` and if you're using 64-bit python, then look for `vcvars64.bat`. Both of these files are installed if you did step 2 correctly, and the path will look something like `C:\Program Files (x86)\Microsoft Visual Studio\$(year)\BuildTools\VC\Auxiliary\Build\vcvars(32/64).bat`. Run the appropriate batch file in a command prompt to create a developer command prompt.
+
 4. `cd` into the pygame-ce directory on your PC.
 5. enter the following commands: 
 ```cmd
