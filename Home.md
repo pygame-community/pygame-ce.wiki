@@ -11,7 +11,7 @@ Pygame CE is built from a majority of C code, a smaller amount of python code, a
 How to build pygame-ce from source so you can make and test changes you make to the code.
 
 * [[Compiling on macOS]].
-* [[Compiling on linux]].
+* [[Compiling on Linux]].
 * [[Compiling on Windows 10 or newer]].
 
 ## Contributing
