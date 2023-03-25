@@ -1,5 +1,0 @@
-## How to become a regular reviewer
-
-To gain the rights to make a meaningful pull request review, as an officially sanctioned member of the contributors team - you have to gain the trust of the current members of the Steering Council. Being part of the contributing team is a position of trust that grants you a fair bit of power of the pygame CE repository. We want people who will treat that trust with respect and help improve pygame CE.
-
-The current process for gaining this trust is mainly through making a series of good contributions to pygame CE, getting involved in the pygame community, here on GitHub and over on the contributing discord for a little while. If you make some insightful pull request reviews, even if they don't official count, that would likely also help your case. The steering council will debate potential new contributor team members, come to a majority decision and then send out an invite.
