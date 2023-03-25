@@ -24,9 +24,7 @@ How to build pygame-ce from source so you can make and test changes you make to 
 ## Reviewing
 
 * [[The Reviewing Process]].
-* [[How to become a reviewer]].
-* [[How to review a pull request]].
-* [[How to become a trusted reviewer]].
+* [[Becoming a Reviewer]].
 
 ## Triaging issues
 
