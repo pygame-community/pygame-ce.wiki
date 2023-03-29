@@ -21,6 +21,10 @@ How to build pygame-ce from source so you can make and test changes you make to 
 * [[Opening a great pull request]].
 * [[Contribution guidelines]]
 
+## Development
+
+ * [[Getting started with pixels, surfaces & SIMD]]
+
 ## Reviewing
 
 * [[The Reviewing Process]].
