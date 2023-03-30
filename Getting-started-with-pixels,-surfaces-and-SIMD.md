@@ -45,13 +45,13 @@ That's the basics of pixels and Surfaces under the hood.
 Now that we know that our standard pixel's channels are stored in four chunks of 8 bits, it is also handy to have some tools to manipulate those 32 bits. This is where C's bitwise operators step in:
 
 ```C
-\\ The bitwise operators
-& \\ Bitwise AND
-| \\ Bitwise OR
-^ \\ Bitwise XOR
-~ \\ Bitwise complement (I like to think of it as an invert)
-<< \\ Bitshift left
->> \\ Bitshift right
+// The bitwise operators
+& // Bitwise AND
+| // Bitwise OR
+^ // Bitwise XOR
+~ // Bitwise complement (I like to think of it as an invert)
+<< // Bitshift left
+>> // Bitshift right
 ``` 
 
 With these we can combine channel masks together, invert masks, shift a pixel along by one channel to add channels together and lots of other tricks. There are lots of explainers out there on the internet about how each of these operators work, but you can go far wrong if you imagine the operation described occurring with each and every bit of the data (e.g. 1010 & 1101 = 1000).
