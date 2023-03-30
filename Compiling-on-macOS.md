@@ -1,5 +1,3 @@
-## The Basic Steps
-
 1. Install [Homebrew](https://brew.sh/) if you don't already have it:
     ```
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
