@@ -49,7 +49,7 @@ Now that we know that our standard pixel's channels are stored in four chunks of
 & \\ Bitwise AND
 | \\ Bitwise OR
 ^ \\ Bitwise XOR
-~ \\ Bitwise4 complement (I like to think of it as an invert)
+~ \\ Bitwise complement (I like to think of it as an invert)
 << \\ Bitshift left
 >> \\ Bitshift right
 ``` 
