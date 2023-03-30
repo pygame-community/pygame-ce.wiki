@@ -1,5 +1,3 @@
-## The Basic Steps
-
 1. Clone/Checkout pygame-ce from github.
 2. Install [Visual Studio Build tools](https://aka.ms/vs/17/release/vs_buildtools.exe). Make sure you Install the "Desktop Development with C++" option (including optional components) to get the latest Visual Studio C compiler. See:
 
