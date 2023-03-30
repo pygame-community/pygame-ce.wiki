@@ -23,7 +23,7 @@ How to build pygame-ce from source so you can make and test changes you make to 
 
 ## Development
 
- * [[Getting started with pixels, surfaces & SIMD]]
+ * [[Getting started with pixels, surfaces and SIMD]]
 
 ## Reviewing
 
