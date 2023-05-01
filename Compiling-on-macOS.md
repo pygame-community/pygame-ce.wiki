@@ -14,3 +14,10 @@
     ```
 
 4. That's it!
+
+## Note:
+If compiling gives you an error that says something like `invalid conversion between vector type '__m64'...` while you're on an Intel-based Mac, then try compiling after setting this environment variable
+```
+export ARCHFLAGS="-arch x86_64"
+```
+[source](https://discuss.python.org/t/pip-install-e-on-macos-suddenly-builds-for-universal2-by-default/16890/18)
