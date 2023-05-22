@@ -5,4 +5,4 @@
 * **Add a copy and paste-able human test program** - This helps reviewers quickly test your code on their machine and makes it more likely your code is going to get human testing on a variety of machines. It can also help explain your PR and justify it.
 * **Add CI/unit tests in the test folder** - this helps make sure your code stays working over time and helps future programmers who may want to make optimisations to it in the future.
 * **Documentation and type hints** - If nobody out in user land knows how your new code works, then they won't use it. If nobody uses it, why did you write it?
-* **Screenshots, Diagrams and graphs** - If you thing they would help then stick 'em in
+* **Screenshots, Diagrams and graphs** - If you think they would help then stick 'em in
