@@ -1,7 +1,7 @@
 This section is for showing performance differences between [pygame-ce](https://github.com/pygame-community/pygame-ce) and [upstream pygame](https://github.com/pygame/pygame)
 
+## pygame.transform.scale
 <details>
-
 <summary> pygame.transform.scale </summary>
 
 As of writing, the most recent release versions of `pygame-ce` (2.3.2) and `pygame` (2.5.2) were tested on Python 3.10, Python 3.11, and Python 3.12.
