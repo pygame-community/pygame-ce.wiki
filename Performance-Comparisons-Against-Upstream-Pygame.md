@@ -20,6 +20,7 @@ As of writing, the most recent release versions of `pygame-ce` (2.3.2) and `pyga
 * 50  (LARGE)
 
 Each surface was scaled up by each scale factor 1,000 times and each iteration was timed with the `timeit` library. In the graphs below, some of the times have been filtered out according to the following rule:
+
 Each data set is assumed to be normally distributed. Following that assumption, each data set had its mean (μ) and standard devation (σ) calculated. Any data points that lied outside of the closed interval [μ-2σ, μ+2σ] was assumed to be an outlier and was not plotted.
 
 The tests were performed with a `main.py` script run for each python/pygame(-ce) version combo, and after all the test runs were done, `visualize.py` was run to create the graphs.
