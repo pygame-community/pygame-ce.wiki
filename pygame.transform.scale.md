@@ -202,3 +202,105 @@ Now for the result graphs (names are in the format `${SURFACE_SIZE}-${SCALE_FACT
 
 ![Small-XSmall](https://github.com/pygame-community/pygame-ce/assets/49015102/1afe4f41-e4ba-4c21-9f35-3bf0fc09b967)
 </details>
+
+<details>
+  <summary>Small-Small.png</summary>
+
+![Small-Small](https://github.com/pygame-community/pygame-ce/assets/49015102/d1760259-4103-471d-9dad-fb906f18b331)
+</details>
+
+<details>
+  <summary>Small-SubMedium.png</summary>
+
+![Small-SubMedium](https://github.com/pygame-community/pygame-ce/assets/49015102/033ce192-45bd-41bc-a93a-de5e828dadb9)
+</details>
+
+<details>
+  <summary>Small-Medium.png</summary>
+
+![Small-Medium](https://github.com/pygame-community/pygame-ce/assets/49015102/af8980e6-0abe-4e25-a4ba-2120d82c9572)
+</details>
+
+<details>
+  <summary>Small-SuperMedium.png</summary>
+
+![Small-SuperMedium](https://github.com/pygame-community/pygame-ce/assets/49015102/5d8d10ab-d430-42c2-9840-13f0d1708623)
+</details>
+
+<details>
+  <summary>Small-Large.png</summary>
+
+![Small-Large](https://github.com/pygame-community/pygame-ce/assets/49015102/5545cac5-c290-45fa-8c45-1744703f561a)
+</details>
+
+<details>
+  <summary>Medium-XSmall.png</summary>
+
+![Medium-XSmall](https://github.com/pygame-community/pygame-ce/assets/49015102/be57211c-27f3-4b09-baa5-7094f4ebdda2)
+</details>
+
+<details>
+  <summary>Medium-Small.png</summary>
+
+![Medium-Small](https://github.com/pygame-community/pygame-ce/assets/49015102/805695d4-38ab-469d-bbcb-1e214d90ee7b)
+</details>
+
+<details>
+  <summary>Medium-SubMedium.png</summary>
+
+![Medium-SubMedium](https://github.com/pygame-community/pygame-ce/assets/49015102/fd84032e-72d9-4256-aaab-4aa93bf99406)
+</details>
+
+<details>
+  <summary>Medium-Medium.png</summary>
+
+![Medium-Medium](https://github.com/pygame-community/pygame-ce/assets/49015102/b4d891c6-35ba-4018-a397-20d5e3d6e358)
+</details>
+
+<details>
+  <summary>Medium-SuperMedium.png</summary>
+
+![Medium-SuperMedium](https://github.com/pygame-community/pygame-ce/assets/49015102/c950e703-b860-40c8-88bb-b9843882496e)
+</details>
+
+<details>
+  <summary>Medium-Large.png</summary>
+
+![Medium-Large](https://github.com/pygame-community/pygame-ce/assets/49015102/d5622c68-c5a6-4e6c-9095-86212456b350)
+</details>
+
+<details>
+  <summary>Large-XSmall.png</summary>
+
+![Large-XSmall](https://github.com/pygame-community/pygame-ce/assets/49015102/5eff211f-a9dd-49cf-b4c5-fe5b1d44f938)
+</details>
+
+<details>
+  <summary>Large-Small.png</summary>
+
+![Large-Small](https://github.com/pygame-community/pygame-ce/assets/49015102/3268e66f-fdf9-4b56-8482-bbc014d86074)
+</details>
+
+<details>
+  <summary>Large-SubMedium.png</summary>
+
+![Large-SubMedium](https://github.com/pygame-community/pygame-ce/assets/49015102/be178ab9-03b2-44fa-a530-99c15bb152d0)
+</details>
+
+<details>
+  <summary>Large-Medium.png</summary>
+
+![Large-Medium](https://github.com/pygame-community/pygame-ce/assets/49015102/02ffa47f-b691-4a57-834a-e068529afbfa)
+</details>
+
+<details>
+  <summary>Large-SuperMedium.png</summary>
+
+![Large-SuperMedium](https://github.com/pygame-community/pygame-ce/assets/49015102/72b187bc-44dd-4993-8bc1-19d17a2df135)
+</details>
+
+<details>
+  <summary>Large-Large.png</summary>
+
+![Large-Large](https://github.com/pygame-community/pygame-ce/assets/49015102/2d43db7c-3662-4035-aa44-21b75decbad2)
+</details>
