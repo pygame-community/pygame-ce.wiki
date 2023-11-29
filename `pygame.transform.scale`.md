@@ -18,7 +18,10 @@ Each data set is assumed to be normally distributed. Following that assumption, 
 
 The tests were performed with a `main.py` script run for each python/pygame(-ce) version combo, and after all the test runs were done, `visualize.py` was run to create the graphs.
 
-`main.py`
+<details>
+
+<summary>main.py</summary>
+
 ```python3
 from timeit import repeat
 from random import randint
@@ -115,8 +118,12 @@ else:
 with open(filename, "w") as dump_file:
     json.dump(times, dump_file, indent=4)
 ```
+</details>
 
-`visualize.py`
+<details>
+
+<summary>visualize.py</summary>
+
 ```python3
 import json
 from statistics import mean, stdev
@@ -185,11 +192,13 @@ for python_version in ["3.10.11", "3.11.5", "3.12.0"]:
             plt.savefig(f"figures/{size}-{scale}.png")
             plt.close()
 ```
+</details>
 
 *note*: `visualize.py` has hardcoded python versions because that is what was installed on my system to use, and what `main.py` saved the files as. I could have written a parser for it to generalize, but I deemed that not worth the effort right now.
 
-Now for the result graphs (names are in the format `${SURFACE_SIZE}_${SCALE_FACTOR}.png`)
+Now for the result graphs (names are in the format `${SURFACE_SIZE}-${SCALE_FACTOR}.png`)
 <details>
   <summary>Small-XSmall.png</summary>
+
 ![Small-XSmall](https://github.com/pygame-community/pygame-ce/assets/49015102/1afe4f41-e4ba-4c21-9f35-3bf0fc09b967)
 </details>
