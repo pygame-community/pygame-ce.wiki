@@ -1,0 +1,1 @@
+This section is for showing performance differences between [pygame-ce](https://github.com/pygame-community/pygame-ce) and [upstream pygame](https://github.com/pygame/pygame)
