@@ -19,9 +19,15 @@ The council shall be elected annually from the date of the first vote (2023-03-1
 
 Voting will be done via [Helios Voting](https://vote.heliosvoting.org/) and each contributor can cast as many votes as there are open council seats (so if the council size is three, you get three votes). At the end of voting, the nominees with the highest vote totals up to the current council size will be duly elected to the new council. The old council will then be responsible for transferring over the requisite GitHub and PyPI roles to the new council. If there are not enough nominees (less nominees than seats), or votes to complete this process (a nominee must receive at least one vote to be elected) then the previous council will decide if the voting process needs to be changed or re-run.
 
-### Current Steering Council - Elected 2023-03-19
+### Current Steering Council - Elected 2024-03-20
 
 * [Ankith](https://github.com/ankith26)
 * [Charlie Hayden](https://github.com/Starbuck5)
 * [Dan Lawrence](https://github.com/MyreMylar)
 
+### Previous Steering Councils
+Elected 2023-03-19:
+
+* [Ankith](https://github.com/ankith26)
+* [Charlie Hayden](https://github.com/Starbuck5)
+* [Dan Lawrence](https://github.com/MyreMylar)
