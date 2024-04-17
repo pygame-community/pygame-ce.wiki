@@ -16,7 +16,6 @@ git clone https://github.com/pygame-community/pygame-ce.git
 3. Change into the pygame subdirectory you just created, and build pygame Community Edition:
 ```
 cd pygame-ce
-python3 -m buildconfig
 python3 -m pip install . --user
 ```
 
@@ -40,8 +39,13 @@ git clone https://github.com/pygame-community/pygame-ce.git
 3. Change into the pygame subdirectory you just created, and build pygame Community Edition:
 ```
 cd pygame-ce
-python3 -m buildconfig
 python3 -m pip install . --user
 ```
 
 4. That's it!
+
+## Common reasons for builds failing
+
+### `mesonpy` is missing an attribute or pip fails to find meson
+
+Some versions of pip have this issue. The solution here is to upgrade pip by running `python3 -m pip install --upgrade pip`.
