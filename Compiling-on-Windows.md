@@ -22,3 +22,6 @@
     ![image](https://github.com/pygame-community/pygame-ce/assets/13382426/e0d07edd-385f-4e47-a2bd-f1dc842fb382)
 
     That's it! You should be able to run the tests and examples now.
+
+7. You may also check out the [[Advanced compilation guide (for developers)]] if you are getting into development or are running into issues.
+
