@@ -10,12 +10,12 @@
 
 3. Clone/Checkout the repository from github (if you have `git` you may use the following command)
     ```
-    git clone .
+    git clone https://github.com/pygame-community/pygame-ce
     ```
 
 4. Clone and install pygame-ce from source:
     ```
-    python3 -m pip install git+https://github.com/pygame-community/pygame-ce.git
+    python3 -m pip install .
     ```
 
 5. That's it! You may also check out the [[Advanced compilation guide (for developers)]] if you are getting into development or are running into issues.
