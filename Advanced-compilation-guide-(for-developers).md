@@ -1,10 +1,8 @@
-# Advanced compilation guide (for developers)
-
 *This guide assumes you have followed along the basic compilation instructions already.*
 
 The usual `pip install .` is good if your goal is to install `pygame-ce` once, but if you are contributing code to `pygame-ce` you will want to repeatedly make minor changes to the codebase, run an install and test your changes. The problem is that `pip install .` can be slow, because this command builds the codebase in an isolated venv, where caching cannot be employed.
 
-For get around it, we can pass `--no-build-isolation` to `pip`. This makes `pip` not use a virtual environment internally and as a result, now `pip` cannot handle build-time dependencies automagically: you have to now manually install those.
+For getting around it, we can pass `--no-build-isolation` to `pip`. This makes `pip` not use a virtual environment internally and as a result, now `pip` cannot handle build-time dependencies automagically: you have to now manually install those.
 
 To do this you have to install the modules mentioned in the `requires` field under `[build-system]` in `pyproject.toml`. At the time of writing of this, the install command works out to
 ```
