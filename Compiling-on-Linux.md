@@ -44,8 +44,6 @@ python3 -m pip install . --user
 
 4. That's it!
 
-## Common reasons for builds failing
+## General Notes
 
-### `mesonpy` is missing an attribute or pip fails to find meson
-
-Some versions of pip have this issue. The solution here is to upgrade pip by running `python3 -m pip install --upgrade pip`.
+You may also check out the [[Advanced compilation guide (for developers)]] if you are getting into development or are running into issues.
