@@ -13,6 +13,7 @@ How to build pygame-ce from source so you can make and test changes you make to 
 * [[Compiling on macOS]].
 * [[Compiling on Linux]].
 * [[Compiling on Windows]].
+* [[Advanced compilation guide (for developers)]]
 
 ## Contributing
 
@@ -29,6 +30,7 @@ How to build pygame-ce from source so you can make and test changes you make to 
 
 * [[The Reviewing Process]].
 * [[Becoming a Reviewer]].
+* [[How to review a pull request]].
 
 ## Triaging issues
 
@@ -47,4 +49,4 @@ Finally there is the steering council, all contributors get a vote for annual el
 
 * [[Governance Policies]]
 * [[The Steering Council]]
-
+* [[Release policy and process]]
