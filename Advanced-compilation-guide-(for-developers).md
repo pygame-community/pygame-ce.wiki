@@ -6,7 +6,7 @@ For getting around it, we can pass `--no-build-isolation` to `pip`. This makes `
 
 To do this you have to install the modules mentioned in the `requires` field under `[build-system]` in `pyproject.toml`. At the time of writing of this, the install command works out to
 ```
-pip install meson-python ninja cython sphinx<=7.2.6
+pip install meson-python<=0.16.0 meson<=1.5.1 ninja<=1.11.1.1 cython<=3.0.11 sphinx<=7.2.6
 ```
 
 Now that the dependencies are taken care of, we can proceed to make the actual build. We can now make use of the "editable" (`-e`) install option. This saves you the effort of having to run the install command after every update. Just make your changes in the source tree, and the next time you `import pygame` the changed files will be re-built (while being much faster than having to do a full re-build).
@@ -14,7 +14,7 @@ Now that the dependencies are taken care of, we can proceed to make the actual b
 Then, we will set a "build directory" (using the `build-dir` option) - the folder where meson will install stuff, to `.mesonpy-rel`. Finally, the install command looks like
 
 ```
-pip install -e . --no-build-isolation -Cbuild-dir=.mesonpy-rel
+pip install -e . --no-build-isolation -Cbuild-dir='.mesonpy-rel'
 ```
 
 ## Making a debug build
@@ -22,7 +22,7 @@ pip install -e . --no-build-isolation -Cbuild-dir=.mesonpy-rel
 If you intend to use `gdb` or similar tools for debugging, you will need to build pygame with debug symbols turned on, and optimizations turned off. Fortunately, it is just one flag away: the modified command you have to run is
 
 ```
-pip install -e . --no-build-isolation -Cbuild-dir=.mesonpy-dbg -Csetup-args=-Dbuildtype=debug
+pip install -e . --no-build-isolation -Cbuild-dir='.mesonpy-dbg' -Csetup-args='-Dbuildtype=debug'
 ```
 
 ## Build-system notes
