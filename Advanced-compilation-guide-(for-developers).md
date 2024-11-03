@@ -8,7 +8,7 @@ To make the entire process of contributing simpler, there is a helper script at 
 
 NOTE: `dev.py` can install and update packages with `pip`, you may want to run the command in a venv if you don't want to clutter your global environment or don't want automated changes made to it. The script also comes with a handy `--venv` flag to create a new venv for you.
 
-The script has a bunch of useful commands and flags, though this doc is only going to focus on the most useful ones. For a complete overview `python dev.py -h` to get a general overview on the top level commands and flags, and `python dev.py [subcommand] -h` to get subcommand specific help.
+The script has a bunch of useful commands and flags, though this doc is only going to focus on the most useful ones. For a complete overview use `python dev.py -h` to get a general overview on the top level commands and flags, and `python dev.py [subcommand] -h` to get subcommand specific help.
 
 ### Building pygame
 
@@ -19,6 +19,7 @@ Builds and installs pygame in "editable" mode by default. The editable mode save
 Some useful variants.
 - `python dev.py build --debug`: Build in debug mode (optimizations disabled and debug symbols enabled) instead of the default release mode.
 - `python dev.py build --sdl3`: Build against SDL3 instead of the default SDL2.
+
 For more flags and more info, do `python dev.py build -h`
 
 ### Building docs
