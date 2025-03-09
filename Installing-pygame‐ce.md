@@ -53,6 +53,7 @@ Now that you have got your virtual environment in your project's directory, you 
   source ./.venv/bin/activate
   ```
 
+> [!NOTE]
 Any time you close the terminal and reopen it again, you will likely have to activate the environment again.
 
 
