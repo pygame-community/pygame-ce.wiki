@@ -23,8 +23,10 @@ This is to be executed by the steering council, or release manager(s) chosen the
     - Run a couple of examples and games.
 3. Make a PR of this branch, and merge it.
 4. Click "publish release", CI automatically makes a PyPI release (after the github actions gets approval from the steering council) from all the wheel artifacts on the draft Github release.
-5. Make a new PR for the bump to the next development version.
-6. Talk about the release!
+5. Delete the `release/[versionname]` branch.
+6. (optional) If the release is the first pre-release for the current version, a new `[versionname]` branch can be made from `main`. If this is done, main can move on to the next release so that it isn't blocked till the final release. Subsequent dev releases (if any) and the final full release for this version should be based of this branch.
+7. Make a new PR for the bump to the next development version.
+8. Talk about the release!
     - Discord
     - Reddit
     - Twitter
