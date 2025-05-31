@@ -1,48 +1,49 @@
-## Debian-based distros (like Ubuntu and Raspberry Pi OS)
 
-1. Install the dependencies:
+## 1. Install the dependencies
+
+### Debian based distros (includes Ubuntu, Mint, PopOS, Raspberry Pi OS, Kali, etc)
+
 ```shell
 sudo apt-get update
 sudo apt-get install build-essential git
-sudo apt-get install libfreetype6-dev libportmidi-dev python3-setuptools python3-dev python3-numpy
+sudo apt-get install libfreetype6-dev libportmidi-dev python3-dev python3-numpy
 sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev 
 ```
 
-2. Clone the repository in a directory you are happy to work in:
-```
-git clone https://github.com/pygame-community/pygame-ce.git
-```
+### Red Hat based distros (includes Fedora, RHEL, CentOS, AlmaLinux, Rocky Linux, etc)
 
-3. Change into the pygame subdirectory you just created, and build pygame Community Edition:
-```
-cd pygame-ce
-python3 -m pip install . --user
+```shell
+sudo dnf check-update
+sudo dnf install pkg-config gcc git
+sudo dnf install freetype-devel portmidi-devel python3-devel python3-numpy
+sudo dnf install SDL2-devel SDL2_image-devel SDL2_mixer-devel SDL2_ttf-devel
 ```
 
-4. That's it!
+if your system has `yum` instead of `dnf` you may try replacing that in the above commands, it will probably work in the same way (but is untested by us)
 
-## Arch-based distros (like Manjaro)
+### Arch-based distros (includes Manjaro, etc)
 
-1. Install the dependencies:
 ```shell
 sudo pacman -Syyu
 sudo pacman -S pkg-config base-devel git
 sudo pacman -S sdl2 sdl2_ttf sdl2_image sdl2_mixer portmidi
-python3 -m pip install numpy setuptools
+python3 -m pip install numpy
 ```
 
-2. Clone the repository in a directory you are happy to work in:
-```
+## 2. Clone the repository
+
+```shell
 git clone https://github.com/pygame-community/pygame-ce.git
-```
-
-3. Change into the pygame subdirectory you just created, and build pygame Community Edition:
-```
 cd pygame-ce
-python3 -m pip install . --user
 ```
 
-4. That's it!
+## 3. Build and install pygame Community Edition
+
+```shell
+python3 -m pip install .
+```
+
+Note some distros will not allow you to use pip to install python packages, in that case you will have to run the above command in a python venv.
 
 ## General Notes
 
