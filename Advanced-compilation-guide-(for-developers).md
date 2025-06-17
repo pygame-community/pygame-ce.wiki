@@ -18,7 +18,9 @@ Builds and installs pygame in "editable" mode by default. The editable mode save
 
 Some useful variants.
 - `python dev.py build --debug`: Build in debug mode (optimizations disabled and debug symbols enabled) instead of the default release mode.
+- `python dev.py build --wheel`: Build a wheel and do a regular install from it, instead of doing the default editable install.
 - `python dev.py build --sdl3`: Build against SDL3 instead of the default SDL2.
+- `python dev.py build --stripped`: Build a stripped pygame-ce build (no docs/examples/tests/stubs).
 
 For more flags and more info, do `python dev.py build -h`
 
