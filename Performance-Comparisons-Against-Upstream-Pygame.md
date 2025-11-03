@@ -25,7 +25,7 @@ something more involved? I wrote a Vector2-based particle simulation with 30000
 particles to test it out. When visualized, it looks like this--
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0b20efe2-d38b-4c99-94e9-8e331b6da404" alt="gif of vector simulation" width=40% />
+  <img src="https://github.com/user-attachments/assets/879ffead-2a5a-4c12-9b5d-e293a098bd9a" alt="gif of vector simulation" width=40% />
 </p>
 
 <details>
@@ -104,6 +104,8 @@ print("Vector simulation finished in", time.time() - start, "seconds")
 |-----------|------------------------------------|
 | pygame-ce | 2.4 seconds                        |
 | pygame    | 2.9 seconds                        |
+
+Note that these numbers are from runs without visualization enabled.
 
 (This benchmark was run using pygame-ce 2.5.6, pygame 2.6.1, Python 3.11.9,
 with a Ryzen 4800H on Windows 11)
