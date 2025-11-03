@@ -1,4 +1,112 @@
-This section is for showing performance differences between [pygame-ce](https://github.com/pygame-community/pygame-ce) and [upstream pygame](https://github.com/pygame/pygame)
+## Introduction
+
+This page exists to showcase the efforts of the pygame-ce development team in the area
+of runtime performance. This page focuses on performance increases for classic pygame
+functions, not performance increases pygame-ce users can get from new APIs-- although
+those also exist. For example, the new 
+[Surface.fblits](https://pyga.me/docs/ref/surface.html#pygame.Surface.fblits)
+function, which allows blitting a sequence of Surfaces more rapidly than `blits`
+(trading some flexibility for speed). Performance showcases compare against the
+pygame library.
+
+## Vectors
+
+In pygame and pygame-ce, the Vector2/3 classes are written in C. So whenever
+something needs to happen in a Vector, the input needs to be converted from Python
+objects into C types. In pygame-ce we've optimized that process in a few places,
+so it will be faster to create a Vector, use Vector methods that take Vector-like
+inputs, or do math between Vectors and scalar numbers. See
+[#3458](https://github.com/pygame-community/pygame-ce/pull/3458),
+[#3454](https://github.com/pygame-community/pygame-ce/pull/3454), or 
+[#2443](https://github.com/pygame-community/pygame-ce/pull/2443).
+
+We have done microbenchmarks in those PRs, but do these optimizations hold up in
+something more involved? I wrote a Vector2-based particle simulation with 30000
+particles to test it out. When visualized, it looks like this--
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0b20efe2-d38b-4c99-94e9-8e331b6da404" alt="gif of vector simulation" width=40% />
+</p>
+
+<details>
+<summary> Vector simulation script </summary>
+
+```py
+import random
+import itertools
+import time
+
+import pygame
+
+# SETTINGS
+WIDTH = 500
+HEIGHT = 500
+ENABLE_VISUALIZATION = False
+
+# Set seed for consistent re-runs
+random.seed(46)
+
+if ENABLE_VISUALIZATION:
+    screen = pygame.display.set_mode((WIDTH, HEIGHT))
+    point_color = pygame.Color("red")
+
+anchors_to_points: dict[tuple[int, int], list[pygame.Vector2]] = dict()
+# Grab a bunch of random points before benchmark starts, we want to benchmark
+# pygame.math, not random.
+random_points = [
+    (random.randint(0, WIDTH), random.randint(0, HEIGHT)) for _ in range(30000)
+]
+
+start = time.time()
+
+# Setup base conditions. This is part of the benchmark because it involves
+# constructing vectors.
+for _ in range(5):
+    anchors_to_points[random_points.pop(0)] = []
+key_iter = itertools.cycle(anchors_to_points.keys())
+while random_points:
+    anchors_to_points[next(key_iter)].append(pygame.Vector2(random_points.pop()))
+
+any_alive = True
+while any_alive:
+    any_alive = False
+    for anchor, points in anchors_to_points.items():
+        for point in points:
+            point_relative_to_anchor = point - anchor
+            distance_from_anchor = point_relative_to_anchor.length()
+
+            if ENABLE_VISUALIZATION:
+                pygame.draw.circle(
+                    screen,
+                    point_color.lerp(
+                        "blue", pygame.math.clamp(distance_from_anchor / 200, 0, 1)
+                    ),
+                    point,
+                    3,
+                )
+
+            if distance_from_anchor > 0.0:
+                any_alive = True
+
+            point_speed = ((point_relative_to_anchor.angle_to((1, 1)) % 90) + 90) / 15
+            point.move_towards_ip(anchor, point_speed)
+
+    if ENABLE_VISUALIZATION:
+        pygame.event.get()
+        pygame.display.flip()
+        screen.fill("black")
+
+print("Vector simulation finished in", time.time() - start, "seconds")
+```
+</details>
+
+|           | Time to complete (lower is better) |
+|-----------|------------------------------------|
+| pygame-ce | 2.4 seconds                        |
+| pygame    | 2.9 seconds                        |
+
+(This benchmark was run using pygame-ce 2.5.6, pygame 2.6.1, Python 3.11.9,
+with a Ryzen 4800H on Windows 11)
 
 ## pygame.transform.scale
 <details>
@@ -312,3 +420,5 @@ Now for the result graphs (names are in the format `${SURFACE_SIZE}-${SCALE_FACT
 ![Large-Large](https://github.com/pygame-community/pygame-ce/assets/49015102/2d43db7c-3662-4035-aa44-21b75decbad2)
 </details>
 </details>
+
+## We've done lots more optimizations, so more sections coming in the future hopefully.
