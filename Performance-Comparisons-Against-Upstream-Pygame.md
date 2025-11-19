@@ -100,15 +100,15 @@ print("Vector simulation finished in", time.time() - start, "seconds")
 ```
 </details>
 
-|           | Time to complete (lower is better) |
-|-----------|------------------------------------|
-| pygame-ce | 2.4 seconds                        |
-| pygame    | 2.9 seconds                        |
+|                 | Time to complete (lower is better) |
+|-----------------|------------------------------------|
+| pygame-ce 2.5.6 | 2.48 seconds                       |
+| pygame-ce 2.1.3 | 2.87 seconds                       |
+| pygame 2.6.1    | 2.89 seconds                       |
 
 Note that these numbers are from runs without visualization enabled.
 
-(This benchmark was run using pygame-ce 2.5.6, pygame 2.6.1, Python 3.11.9,
-with a Ryzen 4800H on Windows 11)
+(This benchmark was run using Python 3.11.9, Ryzen 4800H on Windows 11)
 
 ## pygame.transform.scale
 <details>
