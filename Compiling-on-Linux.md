@@ -30,6 +30,18 @@ sudo pacman -S sdl2 sdl2_ttf sdl2_image sdl2_mixer portmidi
 python3 -m pip install numpy
 ```
 
+### Alpine Linux
+
+The below commands need to be run as super user.
+
+```shell
+apk update
+apk add pkgconf musl-dev gcc git
+apk add freetype-dev portmidi-dev py3-pip python3-dev
+apk add sdl2-dev sdl2_image-dev sdl2_mixer-dev sdl2_ttf-dev
+python3 -m pip install numpy
+```
+
 ## 2. Clone the repository
 
 ```shell
