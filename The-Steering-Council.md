@@ -24,7 +24,7 @@ Voting will be done via [Helios Voting](https://vote.heliosvoting.org/) and each
 
 * [Ankith](https://github.com/ankith26)
 * [Charlie Hayden](https://github.com/Starbuck5)
-* [Dan Lawrence](https://github.com/MyreMylar)
+* [Andrew Coffey](https://github.com/oddbookworm)
 
 ### Previous Steering Councils
 
@@ -34,7 +34,7 @@ Voting will be done via [Helios Voting](https://vote.heliosvoting.org/) and each
 
 * [Ankith](https://github.com/ankith26)
 * [Charlie Hayden](https://github.com/Starbuck5)
-* [Andrew Coffey](https://github.com/oddbookworm)
+* [Dan Lawrence](https://github.com/MyreMylar)
 
 #### Elected 2024-03-20:
 
