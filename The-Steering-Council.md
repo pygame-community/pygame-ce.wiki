@@ -19,8 +19,8 @@ The council shall be elected annually from the date of the first vote (2023-03-1
 
 Voting will be done via [Helios Voting](https://vote.heliosvoting.org/) and each contributor can cast as many votes as there are open council seats (so if the council size is three, you get three votes). At the end of voting, the nominees with the highest vote totals up to the current council size will be duly elected to the new council. The old council will then be responsible for transferring over the requisite GitHub and PyPI roles to the new council. If there are not enough nominees (less nominees than seats), or votes to complete this process (a nominee must receive at least one vote to be elected) then the previous council will decide if the voting process needs to be changed or re-run.
 
-### Current Steering Council - Elected 2025-03-20
-(nominations: https://github.com/pygame-community/pygame-ce/issues/3339, election: https://github.com/pygame-community/pygame-ce/issues/3382)
+### Current Steering Council - Elected 2026-03-20
+(nominations: https://github.com/pygame-community/pygame-ce/issues/3717, election: https://github.com/pygame-community/pygame-ce/issues/3739)
 
 * [Ankith](https://github.com/ankith26)
 * [Charlie Hayden](https://github.com/Starbuck5)
@@ -28,7 +28,15 @@ Voting will be done via [Helios Voting](https://vote.heliosvoting.org/) and each
 
 ### Previous Steering Councils
 
-Elected 2024-03-20:
+#### Elected 2025-03-20:
+
+(nominations: https://github.com/pygame-community/pygame-ce/issues/3339, election: https://github.com/pygame-community/pygame-ce/issues/3382)
+
+* [Ankith](https://github.com/ankith26)
+* [Charlie Hayden](https://github.com/Starbuck5)
+* [Andrew Coffey](https://github.com/oddbookworm)
+
+#### Elected 2024-03-20:
 
 (nominations: https://github.com/pygame-community/pygame-ce/issues/2722, election: https://github.com/pygame-community/pygame-ce/issues/2749)
 
@@ -36,7 +44,7 @@ Elected 2024-03-20:
 * [Charlie Hayden](https://github.com/Starbuck5)
 * [Dan Lawrence](https://github.com/MyreMylar)
 
-Elected 2023-03-19:
+#### Elected 2023-03-19:
 
 * [Ankith](https://github.com/ankith26)
 * [Charlie Hayden](https://github.com/Starbuck5)
