@@ -6,7 +6,7 @@
 ```shell
 sudo apt-get update
 sudo apt-get install build-essential git
-sudo apt-get install libfreetype6-dev libportmidi-dev python3-dev python3-numpy
+sudo apt-get install libfreetype6-dev libportmidi-dev python3-dev python3-pip python3-numpy
 sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev 
 ```
 
