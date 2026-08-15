@@ -44,6 +44,8 @@ We have a `pre-commit` config available, if you want to set up git hooks to auto
 
 `python dev.py test` is a simple shorthand for `python -m pygame.tests` to run all our unit tests. It can also take a list of modules optionally as arguments to run tests on that subset only.
 
+If you’re bringing in dependencies from a package manager (usually on Linux/MacOS), this could lead to some unit tests failing because of how those dependencies differ from the ones we use for the release builds. For example, you might bring in a version of SDL_mixer that doesn’t support WavPack audio, so that test will fail.
+
 ### Wrapping up
 
 Finally, we have the ultimate short hand of all short hands: `python dev.py all`. This command will run all of the above commands in the correct order to ensure that any changes made to pygame-ce are ready to go! This is handy to run before submitting your PRs.
