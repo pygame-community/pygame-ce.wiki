@@ -54,5 +54,5 @@ Finally, we have the ultimate short hand of all short hands: `python dev.py all`
 
 The updated build system that is used by default is based on `meson-python` and you will find that it's well documented [here](https://meson-python.readthedocs.io/en/latest).
 
-The legacy `setup.py` based build system is still around for now, though it may be removed in the long term. In a few cases, you may need to use it (e.g if you are making android or emscripten/wasm builds) and that is done by invoking `setup.py` directly.
+The legacy `setup.py` based build system has been removed on the main branch as part of pygame-ce 3.0, but is still available on the legacy `main-2.x` branch.
 
