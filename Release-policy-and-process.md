@@ -16,7 +16,7 @@ This is to be executed by the Steering Council, or release manager(s) chosen by 
 
 ### Doing the release
 
-1. Make a branch called `release/[versionname]` on the `pygame-ce` GitHub repository, with one version bump commit (see the [`2.5.8` commit](https://github.com/pygame-community/pygame-ce/commit/c8200a9eaa530f884a0a4c3384cefc48006e58be) as an example).
+1. Make a branch called `release/[versionname]` on the `pygame-ce` GitHub repository, with one version bump commit (see [`2.5.9`](https://github.com/pygame-community/pygame-ce/pull/4094) as an example).
     - [CI](https://github.com/pygame-community/pygame-ce/actions/workflows/release-gh-draft.yml) runs on this branch. Once it passes, all wheels are uploaded onto a release that CI drafts automatically.
 2. Write the release notes in this draft release. During this time, contributors (who are org members) are free to test out the wheels, help with the notes and give feedback.
 A checklist useful for testing:
@@ -26,7 +26,7 @@ A checklist useful for testing:
 4. Click "publish release", CI automatically makes a PyPI release (after the GitHub actions gets approval from the steering council) from all the wheel artifacts on the draft GitHub release.
 5. Delete the `release/[versionname]` branch.
 6. (optional) If the release is the first developmental pre-release for the current version, a new `[versionname]` branch can be made from `main`. If this is done, main can move on to the next release so that it isn't blocked until the final release. Subsequent dev releases (if any) and the final full release for this version should be based off this branch.
-7. Make a new PR for the bump to the next development version (see [`2.5.9.dev1`](https://github.com/pygame-community/pygame-ce/pull/3911) as an example).
+7. Make a new PR for the bump to the next development version (see [`2.5.10.dev1`](https://github.com/pygame-community/pygame-ce/pull/4095) as an example).
 8. Talk about the release!
     - Discord
     - Reddit
