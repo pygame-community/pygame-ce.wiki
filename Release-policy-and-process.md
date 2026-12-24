@@ -18,7 +18,6 @@ This is to be executed by the Steering Council, or release manager(s) chosen by 
 
 1. Make a branch called `release/[versionname]` on the `pygame-ce` GitHub repository, with one version bump commit (see the [`2.5.8` commit](https://github.com/pygame-community/pygame-ce/commit/c8200a9eaa530f884a0a4c3384cefc48006e58be) as an example).
     - [CI](https://github.com/pygame-community/pygame-ce/actions/workflows/release-gh-draft.yml) runs on this branch. Once it passes, all wheels are uploaded onto a release that CI drafts automatically.
-    - If CI fails due to a transient (random) error, the CI can be rerun by pushing a new commit or by deleting the GitHub branch and pushing it again.
 2. Write the release notes in this draft release. During this time, contributors (who are org members) are free to test out the wheels, help with the notes and give feedback.
 A checklist useful for testing:
     - Make sure the unit tests pass locally.
